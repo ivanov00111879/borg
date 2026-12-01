@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Borg Backup every 5 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=5min
+Unit=borg-backup.service
+
+[Install]
+WantedBy=timers.target

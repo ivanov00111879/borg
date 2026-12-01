@@ -1,0 +1,118 @@
+---
+- name: Setup BorgBackup Infrastructure
+  hosts: all
+  become: yes
+  vars:
+    borg_passphrase: "OtusStrongPassword2026"
+  tasks:
+    - name: Update apt cache and install borgbackup
+      apt:
+        name: borgbackup
+        state: present
+        update_cache: yes
+
+# Настройка сервера резервного копирования
+- name: Configure Backup Server
+  hosts: backup
+  become: yes
+  tasks:
+    - name: Create filesystem on /dev/sdb
+      filesystem:
+        fstype: ext4
+        dev: /dev/sdb
+
+    - name: Create /var/backup directory
+      file:
+        path: /var/backup
+        state: directory
+        mode: '0755'
+
+    - name: Mount /dev/sdb to /var/backup
+      mount:
+        path: /var/backup
+        src: /dev/sdb
+        fstype: ext4
+        state: mounted
+
+    - name: Create borg user
+      user:
+        name: borg
+        shell: /bin/bash
+        create_home: yes
+
+    - name: Set ownership on /var/backup
+      file:
+        path: /var/backup
+        owner: borg
+        group: borg
+        mode: '0700'
+        recurse: yes
+
+    - name: Create .ssh directory for borg user
+      file:
+        path: /home/borg/.ssh
+        state: directory
+        owner: borg
+        group: borg
+        mode: '0700'
+
+# Настройка клиента
+- name: Configure Client Server
+  hosts: client
+  become: yes
+  vars:
+    borg_passphrase: "OtusStrongPassword2026"
+  tasks:
+    - name: Generate SSH key for root
+      user:
+        name: root
+        generate_ssh_key: yes
+        ssh_key_bits: 2048
+        ssh_key_file: /root/.ssh/id_rsa
+
+    - name: Fetch public SSH key from client
+      slurp:
+        src: /root/.ssh/id_rsa.pub
+      register: client_ssh_key
+
+    - name: Add client SSH key to borg user authorized_keys on backup server
+      authorized_key:
+        user: borg
+        state: present
+        key: "{{ client_ssh_key['content'] | b64decode }}"
+      delegate_to: 192.168.11.160
+
+    - name: Initialize Borg repository
+      shell: |
+        export BORG_PASSPHRASE="{{ borg_passphrase }}"
+        export BORG_RSH="ssh -i /root/.ssh/id_rsa -o StrictHostKeyChecking=no"
+        borg init --encryption=repokey borg@192.168.11.160:/var/backup
+      args:
+        creates: /root/.config/borg/security
+
+    - name: Deploy backup script
+      template:
+        src: templates/borg-backup.sh.j2
+        dest: /usr/local/bin/borg-backup.sh
+        mode: '0750'
+        owner: root
+        group: root
+
+    - name: Deploy systemd service
+      template:
+        src: templates/borg-backup.service.j2
+        dest: /etc/systemd/system/borg-backup.service
+        mode: '0644'
+
+    - name: Deploy systemd timer
+      template:
+        src: templates/borg-backup.timer.j2
+        dest: /etc/systemd/system/borg-backup.timer
+        mode: '0644'
+
+    - name: Reload systemd and start borg-backup.timer
+      systemd:
+        daemon_reload: yes
+        name: borg-backup.timer
+        state: started
+        enabled: yes
