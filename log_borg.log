@@ -1,0 +1,308 @@
+2026-12-05T17:53:54.921638+00:00 vagrant python3.14[4389]: ansible-ansible.legacy.stat Invoked with path=/usr/local/bin/borg-backup.sh follow=False get_checksum=True get_size=False checksum_algorithm=sha1 get_mime=True get_attributes=True get_selinux_context=False
+2026-12-05T17:53:56.251746+00:00 vagrant python3.14[4404]: ansible-ansible.legacy.copy Invoked with dest=/usr/local/bin/borg-backup.sh group=root mode=0750 owner=root src=/home/vagrant/.ansible/tmp/ansible-tmp-1796493233.6341271-30069-124726402778274/.source.sh follow=False _original_basename=borg-backup.sh.j2 checksum=f3984b8fbdb6381c0aec90cfa5d0168eb5f4ccfe backup=False force=True remote_src=False unsafe_writes=False content=NOT_LOGGING_PARAMETER validate=None directory_mode=None local_follow=None seuser=None serole=None selevel=None setype=None attributes=None
+2026-12-05T17:53:57.757236+00:00 vagrant python3.14[4428]: ansible-ansible.legacy.stat Invoked with path=/etc/systemd/system/borg-backup.service follow=False get_checksum=True get_size=False checksum_algorithm=sha1 get_mime=True get_attributes=True get_selinux_context=False
+2026-12-05T17:53:58.971419+00:00 vagrant python3.14[4443]: ansible-ansible.legacy.copy Invoked with dest=/etc/systemd/system/borg-backup.service mode=0644 src=/home/vagrant/.ansible/tmp/ansible-tmp-1796493236.5762322-30084-277092559011394/.source.service follow=False _original_basename=borg-backup.service.j2 checksum=f704a685ebe94826296f2139bab1be06f266cceb backup=False force=True remote_src=False unsafe_writes=False content=NOT_LOGGING_PARAMETER validate=None directory_mode=None local_follow=None owner=None group=None seuser=None serole=None selevel=None setype=None attributes=None
+2026-12-05T17:54:00.241363+00:00 vagrant python3.14[4467]: ansible-ansible.legacy.stat Invoked with path=/etc/systemd/system/borg-backup.timer follow=False get_checksum=True get_size=False checksum_algorithm=sha1 get_mime=True get_attributes=True get_selinux_context=False
+2026-12-05T17:54:01.572804+00:00 vagrant python3.14[4482]: ansible-ansible.legacy.copy Invoked with dest=/etc/systemd/system/borg-backup.timer mode=0644 src=/home/vagrant/.ansible/tmp/ansible-tmp-1796493239.2935982-30099-189053553853099/.source.timer follow=False _original_basename=borg-backup.timer.j2 checksum=cfa9a38ab53998fc4d702a93d936fa07a11befea backup=False force=True remote_src=False unsafe_writes=False content=NOT_LOGGING_PARAMETER validate=None directory_mode=None local_follow=None owner=None group=None seuser=None serole=None selevel=None setype=None attributes=None
+2026-12-05T17:54:03.970874+00:00 vagrant python3.14[4506]: ansible-systemd Invoked with daemon_reload=True enabled=True name=borg-backup.timer state=started daemon_reexec=False scope=system no_block=False force=None masked=None
+2026-12-05T17:54:08.321589+00:00 vagrant systemd[1]: Started borg-backup.timer - Run Borg Backup every 5 minutes.
+2026-12-05T17:54:08.352849+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T17:54:08.372878+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T17:54:12.856535+00:00 vagrant borg-backup: borg@192.168.11.160:/var/backup is not a valid repository. Check repo config.
+2026-12-05T17:54:13.010775+00:00 vagrant borg-backup: ERROR: Backup creation failed!
+2026-12-05T17:54:13.016215+00:00 vagrant systemd[1]: borg-backup.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-05T17:54:13.017205+00:00 vagrant systemd[1]: borg-backup.service: Failed with result 'exit-code'.
+2026-12-05T17:54:13.019213+00:00 vagrant systemd[1]: Failed to start borg-backup.service - Borg Backup Service.
+2026-12-05T17:54:13.020842+00:00 vagrant systemd[1]: borg-backup.service: Consumed 1.757s CPU time over 4.669s wall clock time, 68.9M memory peak.
+2026-12-05T17:59:22.962103+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T17:59:22.985854+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T17:59:28.243870+00:00 vagrant borg-backup: borg@192.168.11.160:/var/backup is not a valid repository. Check repo config.
+2026-12-05T17:59:28.424815+00:00 vagrant borg-backup: ERROR: Backup creation failed!
+2026-12-05T17:59:28.431229+00:00 vagrant systemd[1]: borg-backup.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-05T17:59:28.432204+00:00 vagrant systemd[1]: borg-backup.service: Failed with result 'exit-code'.
+2026-12-05T17:59:28.434547+00:00 vagrant systemd[1]: Failed to start borg-backup.service - Borg Backup Service.
+2026-12-05T17:59:28.436232+00:00 vagrant systemd[1]: borg-backup.service: Consumed 1.770s CPU time over 5.475s wall clock time, 68.8M memory peak.
+2026-12-05T18:03:10.471391+00:00 vagrant python3.14[5119]: ansible-ansible.legacy.stat Invoked with path=/usr/local/bin/borg-backup.sh follow=False get_checksum=True get_size=False checksum_algorithm=sha1 get_mime=True get_attributes=True get_selinux_context=False
+2026-12-05T18:03:12.014708+00:00 vagrant python3.14[5136]: ansible-ansible.legacy.copy Invoked with dest=/usr/local/bin/borg-backup.sh group=root mode=0750 owner=root src=/home/vagrant/.ansible/tmp/ansible-tmp-1796493789.2253551-30311-217824776518876/.source.sh follow=False _original_basename=borg-backup.sh.j2 checksum=6c220db682c53310ee543820a19b3391a953b1c1 backup=False force=True remote_src=False unsafe_writes=False content=NOT_LOGGING_PARAMETER validate=None directory_mode=None local_follow=None seuser=None serole=None selevel=None setype=None attributes=None
+2026-12-05T18:03:13.380025+00:00 vagrant python3.14[5160]: ansible-ansible.legacy.stat Invoked with path=/etc/systemd/system/borg-backup.service follow=False get_checksum=True get_size=False checksum_algorithm=sha1 get_mime=True get_attributes=True get_selinux_context=False
+2026-12-05T18:03:14.477008+00:00 vagrant python3.14[5173]: ansible-ansible.legacy.file Invoked with mode=0644 dest=/etc/systemd/system/borg-backup.service _original_basename=borg-backup.service.j2 recurse=False state=file path=/etc/systemd/system/borg-backup.service force=False follow=True modification_time_format=%Y%m%d%H%M.%S access_time_format=%Y%m%d%H%M.%S unsafe_writes=False _diff_peek=None src=None modification_time=None access_time=None owner=None group=None seuser=None serole=None selevel=None setype=None attributes=None
+2026-12-05T18:03:15.832181+00:00 vagrant python3.14[5197]: ansible-ansible.legacy.stat Invoked with path=/etc/systemd/system/borg-backup.timer follow=False get_checksum=True get_size=False checksum_algorithm=sha1 get_mime=True get_attributes=True get_selinux_context=False
+2026-12-05T18:03:17.206935+00:00 vagrant python3.14[5210]: ansible-ansible.legacy.file Invoked with mode=0644 dest=/etc/systemd/system/borg-backup.timer _original_basename=borg-backup.timer.j2 recurse=False state=file path=/etc/systemd/system/borg-backup.timer force=False follow=True modification_time_format=%Y%m%d%H%M.%S access_time_format=%Y%m%d%H%M.%S unsafe_writes=False _diff_peek=None src=None modification_time=None access_time=None owner=None group=None seuser=None serole=None selevel=None setype=None attributes=None
+2026-12-05T18:03:19.295600+00:00 vagrant python3.14[5234]: ansible-systemd Invoked with daemon_reload=True enabled=True name=borg-backup.timer state=started daemon_reexec=False scope=system no_block=False force=None masked=None
+2026-12-05T18:04:30.900615+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:04:30.980399+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:04:39.296011+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:04:39.297767+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:04:39.298290+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:04:31
+2026-12-05T18:04:39.298742+00:00 vagrant borg-backup: Archive fingerprint: ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3
+2026-12-05T18:04:39.299137+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:04:36
+2026-12-05T18:04:39.299569+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:04:39
+2026-12-05T18:04:39.300114+00:00 vagrant borg-backup: Duration: 2.68 seconds
+2026-12-05T18:04:39.300520+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:04:39.302429+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:04:39.302742+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:04:39.302892+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:04:39.303027+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB              1.04 MB
+2026-12-05T18:04:39.303157+00:00 vagrant borg-backup: All archives:                2.34 MB              1.07 MB              1.13 MB
+2026-12-05T18:04:39.303285+00:00 vagrant borg-backup: 
+2026-12-05T18:04:39.303457+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:04:39.303592+00:00 vagrant borg-backup: Chunk index:                     839                  861
+2026-12-05T18:04:39.303718+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:04:39.604790+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:04:43.590169+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:04:47.027058+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:04:47.351612+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:04:47.359775+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:04:47.361630+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:04:47.364182+00:00 vagrant systemd[1]: borg-backup.service: Consumed 7.574s CPU time over 16.470s wall clock time, 70.8M memory peak.
+2026-12-05T18:10:02.387364+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:10:02.435900+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:10:09.136083+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:10:09.136902+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:10:09.137507+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:10:03
+2026-12-05T18:10:09.138249+00:00 vagrant borg-backup: Archive fingerprint: bb2242fae0a1feb6f1670d7b6364f26eb517f5c6816ed1e1505efa4aef216996
+2026-12-05T18:10:09.139204+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:10:08
+2026-12-05T18:10:09.139815+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:10:08
+2026-12-05T18:10:09.140175+00:00 vagrant borg-backup: Duration: 0.65 seconds
+2026-12-05T18:10:09.140606+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:10:09.141147+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:10:09.141630+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:10:09.142024+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:10:09.142512+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:10:09.143053+00:00 vagrant borg-backup: All archives:                4.68 MB              2.13 MB              1.13 MB
+2026-12-05T18:10:09.143657+00:00 vagrant borg-backup: 
+2026-12-05T18:10:09.145933+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:10:09.146244+00:00 vagrant borg-backup: Chunk index:                     840                 1722
+2026-12-05T18:10:09.146399+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:10:09.471416+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:10:13.809466+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:10:17.336515+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:10:03              Sat, 2026-12-05 18:10:08 [bb2242fae0a1feb6f1670d7b6364f26eb517f5c6816ed1e1505efa4aef216996]
+2026-12-05T18:10:17.337263+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:10:17.639978+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:10:17.646073+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:10:17.647508+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:10:17.649221+00:00 vagrant systemd[1]: borg-backup.service: Consumed 7.056s CPU time over 15.264s wall clock time, 69M memory peak.
+2026-12-05T18:15:14.293523+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:15:14.322266+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:15:20.824493+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:15:20.825482+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:15:20.826062+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:15:15
+2026-12-05T18:15:20.826468+00:00 vagrant borg-backup: Archive fingerprint: 5e81ef87a7ec0be3919e51597d15064216978e7b0658f1a990afc575b8dca9ba
+2026-12-05T18:15:20.826923+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:15:20
+2026-12-05T18:15:20.827355+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:15:20
+2026-12-05T18:15:20.827805+00:00 vagrant borg-backup: Duration: 0.57 seconds
+2026-12-05T18:15:20.828292+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:15:20.828715+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:15:20.829134+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:15:20.829554+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:15:20.829929+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:15:20.830401+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:15:20.830828+00:00 vagrant borg-backup: 
+2026-12-05T18:15:20.831822+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:15:20.832083+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:15:20.834896+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:15:21.145266+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:15:25.621543+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:15:29.103399+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:15:15              Sat, 2026-12-05 18:15:20 [5e81ef87a7ec0be3919e51597d15064216978e7b0658f1a990afc575b8dca9ba]
+2026-12-05T18:15:29.191666+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:10:03              Sat, 2026-12-05 18:10:08 [bb2242fae0a1feb6f1670d7b6364f26eb517f5c6816ed1e1505efa4aef216996]
+2026-12-05T18:15:29.193430+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:15:29.607738+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:15:29.615558+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:15:29.618309+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:15:29.622027+00:00 vagrant systemd[1]: borg-backup.service: Consumed 7.061s CPU time over 15.327s wall clock time, 69.1M memory peak.
+2026-12-05T18:20:14.436583+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:20:14.459412+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:20:20.795468+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:20:20.796490+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:20:20.796817+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:20:15
+2026-12-05T18:20:20.797310+00:00 vagrant borg-backup: Archive fingerprint: 55a9d1b693152375b3262dbc4c2eed2286e4177be07d693da67a752a82b45e39
+2026-12-05T18:20:20.797718+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:20:20
+2026-12-05T18:20:20.798226+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:20:20
+2026-12-05T18:20:20.798740+00:00 vagrant borg-backup: Duration: 0.56 seconds
+2026-12-05T18:20:20.799200+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:20:20.799599+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:20:20.800024+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:20:20.800511+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:20:20.800837+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:20:20.801204+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:20:20.801569+00:00 vagrant borg-backup: 
+2026-12-05T18:20:20.802072+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:20:20.803695+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:20:20.803842+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:20:21.098383+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:20:25.484708+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:20:28.958064+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:20:15              Sat, 2026-12-05 18:20:20 [55a9d1b693152375b3262dbc4c2eed2286e4177be07d693da67a752a82b45e39]
+2026-12-05T18:20:29.050345+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:15:15              Sat, 2026-12-05 18:15:20 [5e81ef87a7ec0be3919e51597d15064216978e7b0658f1a990afc575b8dca9ba]
+2026-12-05T18:20:29.052208+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:20:29.450580+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:20:29.456840+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:20:29.463011+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:20:29.463317+00:00 vagrant systemd[1]: borg-backup.service: Consumed 6.973s CPU time over 15.025s wall clock time, 69M memory peak.
+2026-12-05T18:25:14.757278+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:25:14.790125+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:25:21.341433+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:25:21.342731+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:25:21.343304+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:25:15
+2026-12-05T18:25:21.343690+00:00 vagrant borg-backup: Archive fingerprint: 9896337f034b8c8732a5b2ea8613ad0ce55954c59d6c536b8eb007c377eb9411
+2026-12-05T18:25:21.344104+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:25:20
+2026-12-05T18:25:21.344535+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:25:21
+2026-12-05T18:25:21.344922+00:00 vagrant borg-backup: Duration: 0.62 seconds
+2026-12-05T18:25:21.345381+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:25:21.345870+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:25:21.346315+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:25:21.347533+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:25:21.347824+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:25:21.348045+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:25:21.348330+00:00 vagrant borg-backup: 
+2026-12-05T18:25:21.349254+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:25:21.349545+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:25:21.349785+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:25:21.688704+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:25:26.248707+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:25:29.673882+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:25:15              Sat, 2026-12-05 18:25:20 [9896337f034b8c8732a5b2ea8613ad0ce55954c59d6c536b8eb007c377eb9411]
+2026-12-05T18:25:29.763289+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:20:15              Sat, 2026-12-05 18:20:20 [55a9d1b693152375b3262dbc4c2eed2286e4177be07d693da67a752a82b45e39]
+2026-12-05T18:25:29.763994+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:25:30.159356+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:25:30.165774+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:25:30.170139+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:25:30.170967+00:00 vagrant systemd[1]: borg-backup.service: Consumed 6.940s CPU time over 15.415s wall clock time, 69.1M memory peak.
+2026-12-05T18:30:14.904532+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:30:14.932390+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:30:21.477671+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:30:21.478445+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:30:21.479002+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:30:15
+2026-12-05T18:30:21.479380+00:00 vagrant borg-backup: Archive fingerprint: c4280d92cf3d2426112fab1f3fd6695223e7f7a3d9d02024e329b4bcb26b805c
+2026-12-05T18:30:21.479773+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:30:20
+2026-12-05T18:30:21.480215+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:30:21
+2026-12-05T18:30:21.480588+00:00 vagrant borg-backup: Duration: 0.85 seconds
+2026-12-05T18:30:21.480954+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:30:21.481372+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:30:21.481751+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:30:21.482156+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:30:21.482522+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:30:21.482922+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:30:21.483401+00:00 vagrant borg-backup: 
+2026-12-05T18:30:21.483692+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:30:21.485482+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:30:21.485637+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:30:21.802783+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:30:26.150154+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:30:30.064387+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:30:15              Sat, 2026-12-05 18:30:20 [c4280d92cf3d2426112fab1f3fd6695223e7f7a3d9d02024e329b4bcb26b805c]
+2026-12-05T18:30:30.157485+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:25:15              Sat, 2026-12-05 18:25:20 [9896337f034b8c8732a5b2ea8613ad0ce55954c59d6c536b8eb007c377eb9411]
+2026-12-05T18:30:30.160245+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:30:30.554574+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:30:30.560402+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:30:30.561926+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:30:30.563787+00:00 vagrant systemd[1]: borg-backup.service: Consumed 7.354s CPU time over 15.661s wall clock time, 68.9M memory peak.
+2026-12-05T18:35:15.049781+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:35:15.071125+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:35:21.434212+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:35:21.435005+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:35:21.435434+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:35:15
+2026-12-05T18:35:21.435904+00:00 vagrant borg-backup: Archive fingerprint: a84aefbb67b0627656b39de1f30ff516b58868a5faecfd76cfa09a6207b2dd21
+2026-12-05T18:35:21.436340+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:35:20
+2026-12-05T18:35:21.436738+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:35:21
+2026-12-05T18:35:21.437137+00:00 vagrant borg-backup: Duration: 0.57 seconds
+2026-12-05T18:35:21.437542+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:35:21.438033+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:35:21.438416+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:35:21.438851+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:35:21.439242+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:35:21.439645+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:35:21.440014+00:00 vagrant borg-backup: 
+2026-12-05T18:35:21.441108+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:35:21.441352+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:35:21.441629+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:35:21.762833+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:35:26.196884+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:35:29.734607+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:35:15              Sat, 2026-12-05 18:35:20 [a84aefbb67b0627656b39de1f30ff516b58868a5faecfd76cfa09a6207b2dd21]
+2026-12-05T18:35:29.825980+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:30:15              Sat, 2026-12-05 18:30:20 [c4280d92cf3d2426112fab1f3fd6695223e7f7a3d9d02024e329b4bcb26b805c]
+2026-12-05T18:35:29.827754+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:35:30.237840+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:35:30.245399+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:35:30.247487+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:35:30.250001+00:00 vagrant systemd[1]: borg-backup.service: Consumed 6.963s CPU time over 15.199s wall clock time, 69.1M memory peak.
+2026-12-05T18:40:15.263833+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:40:15.322506+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:40:21.592045+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:40:21.592939+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:40:21.593368+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:40:16
+2026-12-05T18:40:21.593807+00:00 vagrant borg-backup: Archive fingerprint: 5ffad7ee203d3e766f338f41fbabc1a0626e79c5fc2443fdbff9c75e119eccba
+2026-12-05T18:40:21.594194+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:40:20
+2026-12-05T18:40:21.594624+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:40:21
+2026-12-05T18:40:21.595165+00:00 vagrant borg-backup: Duration: 0.55 seconds
+2026-12-05T18:40:21.595587+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:40:21.596022+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:40:21.596453+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:40:21.596980+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:40:21.597356+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:40:21.597822+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:40:21.598248+00:00 vagrant borg-backup: 
+2026-12-05T18:40:21.598747+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:40:21.599907+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:40:21.600204+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:40:21.916753+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:40:26.434729+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:40:29.885978+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:40:16              Sat, 2026-12-05 18:40:20 [5ffad7ee203d3e766f338f41fbabc1a0626e79c5fc2443fdbff9c75e119eccba]
+2026-12-05T18:40:29.971653+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:35:15              Sat, 2026-12-05 18:35:20 [a84aefbb67b0627656b39de1f30ff516b58868a5faecfd76cfa09a6207b2dd21]
+2026-12-05T18:40:29.972390+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:40:30.328448+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:40:30.334526+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:40:30.338442+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:40:30.339279+00:00 vagrant systemd[1]: borg-backup.service: Consumed 6.758s CPU time over 15.078s wall clock time, 69.1M memory peak.
+2026-12-05T18:45:15.484311+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:45:15.513352+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:45:21.649227+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:45:21.649964+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:45:21.650510+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:45:16
+2026-12-05T18:45:21.650956+00:00 vagrant borg-backup: Archive fingerprint: 09f5ccd3423d4e401cfe680465c3c7dcd01e2188c9b484e0588cafac77007cfa
+2026-12-05T18:45:21.651511+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:45:20
+2026-12-05T18:45:21.651908+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:45:21
+2026-12-05T18:45:21.652351+00:00 vagrant borg-backup: Duration: 0.51 seconds
+2026-12-05T18:45:21.652723+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:45:21.653125+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:45:21.653514+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:45:21.653921+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:45:21.654408+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:45:21.654806+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:45:21.655324+00:00 vagrant borg-backup: 
+2026-12-05T18:45:21.655829+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:45:21.657463+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:45:21.657596+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:45:21.995337+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:45:26.378963+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:45:29.965091+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:45:16              Sat, 2026-12-05 18:45:20 [09f5ccd3423d4e401cfe680465c3c7dcd01e2188c9b484e0588cafac77007cfa]
+2026-12-05T18:45:30.056408+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:40:16              Sat, 2026-12-05 18:40:20 [5ffad7ee203d3e766f338f41fbabc1a0626e79c5fc2443fdbff9c75e119eccba]
+2026-12-05T18:45:30.058277+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:45:30.430126+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:45:30.436516+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:45:30.438225+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:45:30.440071+00:00 vagrant systemd[1]: borg-backup.service: Consumed 6.889s CPU time over 14.956s wall clock time, 69.1M memory peak.
+2026-12-05T18:50:15.762123+00:00 vagrant systemd[1]: Starting borg-backup.service - Borg Backup Service...
+2026-12-05T18:50:15.791772+00:00 vagrant borg-backup: Starting backup of /etc
+2026-12-05T18:50:22.489474+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:50:22.490164+00:00 vagrant borg-backup: Repository: ssh://borg@192.168.11.160/var/backup/client
+2026-12-05T18:50:22.490876+00:00 vagrant borg-backup: Archive name: etc-2026-12-05_18:50:16
+2026-12-05T18:50:22.491328+00:00 vagrant borg-backup: Archive fingerprint: 6e1ed39b17fbfa253bcda5923b644d6fc684cc60082467b35f3c1f6d300eb8a9
+2026-12-05T18:50:22.491862+00:00 vagrant borg-backup: Time (start): Sat, 2026-12-05 18:50:21
+2026-12-05T18:50:22.492283+00:00 vagrant borg-backup: Time (end):   Sat, 2026-12-05 18:50:22
+2026-12-05T18:50:22.492665+00:00 vagrant borg-backup: Duration: 0.64 seconds
+2026-12-05T18:50:22.493246+00:00 vagrant borg-backup: Number of files: 874
+2026-12-05T18:50:22.493525+00:00 vagrant borg-backup: Utilization of max. archive size: 0%
+2026-12-05T18:50:22.493952+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:50:22.494363+00:00 vagrant borg-backup:                        Original size      Compressed size    Deduplicated size
+2026-12-05T18:50:22.494733+00:00 vagrant borg-backup: This archive:                2.34 MB              1.07 MB                  0 B
+2026-12-05T18:50:22.495139+00:00 vagrant borg-backup: All archives:                7.02 MB              3.20 MB              1.13 MB
+2026-12-05T18:50:22.495521+00:00 vagrant borg-backup: 
+2026-12-05T18:50:22.495969+00:00 vagrant borg-backup:                        Unique chunks         Total chunks
+2026-12-05T18:50:22.496929+00:00 vagrant borg-backup: Chunk index:                     841                 2583
+2026-12-05T18:50:22.497222+00:00 vagrant borg-backup: ------------------------------------------------------------------------------
+2026-12-05T18:50:22.797280+00:00 vagrant borg-backup: Checking repository integrity
+2026-12-05T18:50:27.133477+00:00 vagrant borg-backup: Pruning old backups
+2026-12-05T18:50:30.724739+00:00 vagrant borg-backup: Keeping archive (rule: daily #1):            etc-2026-12-05_18:50:16              Sat, 2026-12-05 18:50:21 [6e1ed39b17fbfa253bcda5923b644d6fc684cc60082467b35f3c1f6d300eb8a9]
+2026-12-05T18:50:30.810129+00:00 vagrant borg-backup: Pruning archive (1/1):                       etc-2026-12-05_18:45:16              Sat, 2026-12-05 18:45:20 [09f5ccd3423d4e401cfe680465c3c7dcd01e2188c9b484e0588cafac77007cfa]
+2026-12-05T18:50:30.811818+00:00 vagrant borg-backup: Keeping archive (rule: daily[oldest] #2):    etc-2026-12-05_18:04:31              Sat, 2026-12-05 18:04:36 [ed9cf43566b43d169c9d4a950444eef93330de029e74ce0fd26ae797d3fceba3]
+2026-12-05T18:50:31.188581+00:00 vagrant borg-backup: Backup process finished successfully
+2026-12-05T18:50:31.194818+00:00 vagrant systemd[1]: borg-backup.service: Deactivated successfully.
+2026-12-05T18:50:31.196721+00:00 vagrant systemd[1]: Finished borg-backup.service - Borg Backup Service.
+2026-12-05T18:50:31.200129+00:00 vagrant systemd[1]: borg-backup.service: Consumed 7.028s CPU time over 15.438s wall clock time, 68.9M memory peak.
